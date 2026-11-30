@@ -1257,6 +1257,12 @@
           "title": "MLOps 模型再訓練與版本控制",
           "generated": true,
           "path": "content/vibecoding-masterclass/day-209"
+        },
+        {
+          "day": 210,
+          "title": "MLOps 特徵儲存與管理",
+          "generated": true,
+          "path": "content/vibecoding-masterclass/day-210"
         }
       ]
     }
