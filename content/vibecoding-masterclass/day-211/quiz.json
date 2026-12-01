@@ -1,0 +1,41 @@
+{"questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "question": "MLOps 實現模型部署自動化的一個核心目標是什麼？",
+      "options": [
+        "確保資料科學家可以完全手動控制部署流程。",
+        "將模型從開發到生產、監控與維護的整個生命週期進行自動化與標準化。",
+        "取代人工智慧專家的角色，使其不再參與模型訓練。",
+        "主要專注於提升模型的訓練速度而非部署效率。"
+      ],
+      "answerIndex": 1,
+      "explanation": "MLOps 的核心目標之一是透過自動化與標準化，縮短模型從實驗室到實際部署的週期，並確保整個生命週期的可控性、可重複性與可維護性。"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "question": "在模型部署策略中，哪一種方法是先將新版模型部署到一小部分使用者或流量上，逐步觀察其行為與性能，確認無誤後再擴大部署範圍？",
+      "options": [
+        "藍綠部署 (Blue/Green Deployment)",
+        "金絲雀發布 (Canary Release)",
+        "A/B 測試 (A/B Testing)",
+        "原地更新 (In-place Update)"
+      ],
+      "answerIndex": 1,
+      "explanation": "金絲雀發布 (Canary Release) 的特點是逐步發布，將新模型首先推向少量用戶，以最小化潛在風險，並在確認穩定後逐步將更多流量導向新模型。"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "question": "哪一個 MLOps 元件主要負責追蹤生產環境中模型性能的變化，例如模型準確度下降、資料漂移 (Data Drift) 或概念漂移 (Concept Drift)？",
+      "options": [
+        "特徵儲存庫 (Feature Store)",
+        "模型註冊中心 (Model Registry)",
+        "實驗追蹤系統 (Experiment Tracking System)",
+        "模型監控系統 (Model Monitoring System)"
+      ],
+      "answerIndex": 3,
+      "explanation": "模型監控系統專門用於在模型部署到生產環境後，持續追蹤其性能指標、輸入資料分佈、預測結果等，以便及時發現並處理模型性能下降或環境變化的問題。"
+    }
+  ]}
