@@ -1269,6 +1269,12 @@
           "title": "MLOps 模型部署策略與實戰",
           "generated": true,
           "path": "content/vibecoding-masterclass/day-211"
+        },
+        {
+          "day": 212,
+          "title": "MLOps 自动化管线與 CI/CD 實戰",
+          "generated": true,
+          "path": "content/vibecoding-masterclass/day-212"
         }
       ]
     }

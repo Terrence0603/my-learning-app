@@ -1,0 +1,43 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "question": "在 MLOps 架構中，傳統軟體工程的 CI/CD 與 MLOps 自動化管線最大的核心差異是什麼？",
+      "options": [
+        "MLOps 只需要關注程式碼的版本控制，不需要管資料",
+        "MLOps 除了程式碼與基礎設施的變更外，還需要額外處理「資料」與「模型」的自動化測試、驗證與部署",
+        "傳統 CI/CD 包含機器學習模型的訓練過程，而 MLOps 沒有",
+        "MLOps 完全不需要進行自動化測試，只需要人工審查"
+      ],
+      "answerIndex": 1,
+      "explanation": "MLOps 的獨特性在於資料與模型具備動態性與不確定性，因此管線除了傳統的程式碼 CI/CD 外，還必須包含資料驗證、模型訓練、模型評估與模型註冊等機器學習特有的生命週期自動化。"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "question": "當 MLOps 管線中的「資料分佈」發生顯著改變，導致線上模型預測準確度下降時，這種現象被稱為什麼？",
+      "options": [
+        "程式碼回滾 (Code Rollback)",
+        "管線死結 (Pipeline Deadlock)",
+        "資料飄移或概念飄移 (Data/Concept Drift)",
+        "記憶體溢位 (Memory Overflow)"
+      ],
+      "answerIndex": 2,
+      "explanation": "資料飄移 (Data Drift) 或概念飄移 (Concept Drift) 是指生產環境中輸入資料或目標變數的統計特性隨時間改變，這是觸發 MLOps 自動化重新訓練 (Retraining) 管線的重要關鍵。"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "question": "在 MLOps 的 CI/CD 實踐中，模型註冊中心 (Model Registry) 主要扮演什麼角色？",
+      "options": [
+        "用來儲存原始的訓練日誌與系統 CPU 使用率",
+        "用來進行網頁前端的負載平衡",
+        "用來管理不同版本模型的訓練參數、效能指標評估結果與生命週期狀態（如 Staging、Production）",
+        "用來編譯 Python 程式碼的打包工具"
+      ],
+      "answerIndex": 2,
+      "explanation": "模型註冊中心是 MLOps 的核心元件之一，負責集中管理模型的版本控制、標籤、評估指標與部署狀態，確保 CI/CD 部署階段能夠正確拉取並部署核可的模型。"
+    }
+  ]
+}
