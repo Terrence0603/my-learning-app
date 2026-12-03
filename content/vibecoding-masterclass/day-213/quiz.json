@@ -1,0 +1,28 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "question": "在 MLOps 系統效能優化中，針對高併發與低延遲需求的線上模型服務，最常使用的架構優化手段為何？",
+      "options": ["增加訓練資料量", "模型量化 (Quantization) 與批次處理 (Batching)", "降低特徵工程的複雜度", "手動重新訓練所有模型"],
+      "answerIndex": 1,
+      "explanation": "模型量化可以減少模型大小與計算資源，而批次處理能有效提升 GPU 的吞吐量，兩者皆是針對線上推理 (Inference) 階段降低延遲與提升併發的核心優化手段。"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "question": "當 MLOps 監控系統發現線上模型的預測準確度開始顯著下降，但輸入資料的格式與分佈沒有明顯報錯時，最可能遭遇了下列哪種問題？",
+      "options": ["硬體記憶體不足 (OOM)", "資料漂移 (Data Drift) 或概念漂移 (Concept Drift)", "API 網路連線逾時", "資料庫索引失效"],
+      "answerIndex": 1,
+      "explanation": "當系統運作正常但預測表現下滑，通常是因為真實世界的資料分佈或目標變數與訓練時產生了差異，這屬於資料漂移或概念漂移的範疇。"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "question": "在進行 MLOps 系統的故障排除 (Troubleshooting) 時，若模型推論服務頻繁出現 Out-Of-Memory (OOM) 錯誤，下列哪一項通常是最直接且有效的初步排查與解決方向？",
+      "options": ["檢查並限制單次請求的 Batch Size 或優化記憶體回收機制", "直接更換雲端供應商", "將模型的超參數全部歸零重設", "關閉所有的日誌紀錄 (Logging)"],
+      "answerIndex": 0,
+      "explanation": "OOM 通常是由於記憶體用量超出負荷，過大的 Batch Size 或未釋放的張量 (Tensor) 是常見原因，因此調整批次大小與記憶體管理是首要排查方向。"
+    }
+  ]
+}

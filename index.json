@@ -1275,6 +1275,12 @@
           "title": "MLOps 自动化管线與 CI/CD 實戰",
           "generated": true,
           "path": "content/vibecoding-masterclass/day-212"
+        },
+        {
+          "day": 213,
+          "title": "Day 2\n13: MLOps 系統效能優化與故障排除實戰",
+          "generated": true,
+          "path": "content/vibecoding-masterclass/day-213"
         }
       ]
     }
