@@ -1,0 +1,43 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "question": "在 MLOps 的可觀測性（Observability）架構中，下列何者通常被用來收集與追蹤機器學習模型的非結構化資料（如文字、圖片輸入）以及特徵分佈（Feature Distribution）？",
+      "options": [
+        "Prometheus",
+        "Grafana",
+        "Arize AI / Evidently AI",
+        "Fluentd"
+      ],
+      "answerIndex": 2,
+      "explanation": "Arize AI 與 Evidently AI 等工具專門設計用於機器學習模型監控，能夠處理特徵飄移（Feature Drift）、預測飄移（Prediction Drift）以及非結構化資料的品質監控，這是傳統 IT 監控工具較難做到的。"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "question": "當企業級 ML 模型上線後，若要即時偵測模型的「資料飄移（Data Drift）」，最主要的評估依據是什麼？",
+      "options": [
+        "伺服器的 CPU 使用率與記憶體佔用量",
+        "生產環境（Production）的特徵分佈與訓練環境（Training）的基準分佈之間的差異",
+        "模型推論的平均 Latency（延遲時間）是否超過 100 毫秒",
+        "API 閘道器的 HTTP 500 錯誤率"
+      ],
+      "answerIndex": 1,
+      "explanation": "資料飄移（Data Drift）是指模型在生產環境中實際接收到的輸入資料特徵分佈，與當初模型訓練時所使用的資料分佈產生了顯著的統計學差異。"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "question": "在建立企業級 MLOps 警報（Alerting）機制時，為了避免維運團隊陷入「警報疲勞（Alert Fatigue）」，下列哪一種做法是最正確的？",
+      "options": [
+        "設定只要模型預測信心分數低於 99% 就立刻發送高優勢警報",
+        "關閉所有自動化警報，改由人工每天手動檢查報表",
+        "基於業務影響度與模型實際效能退化指標（如準確度顯著下降或資料嚴重飄移）來設定分級與合理的閾值",
+        "只監控系統基礎設施的指標，完全忽略機器學習專屬的指標"
+      ],
+      "answerIndex": 2,
+      "explanation": "為了避免警報疲勞，必須針對真正會影響業務與模型效能的關鍵指標設定合理的門檻，並進行分級（例如：資訊、警告、嚴重），而不是對微小的波動或不相關的系統指標頻繁發送通知。"
+    }
+  ]
+}

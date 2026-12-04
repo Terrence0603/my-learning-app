@@ -1281,6 +1281,12 @@
           "title": "Day 2\n13: MLOps 系統效能優化與故障排除實戰",
           "generated": true,
           "path": "content/vibecoding-masterclass/day-213"
+        },
+        {
+          "day": 214,
+          "title": "Day 214: MLOps 企業級監控與可觀測性實戰",
+          "generated": true,
+          "path": "content/vibecoding-masterclass/day-214"
         }
       ]
     }
