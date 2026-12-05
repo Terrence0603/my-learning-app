@@ -1,0 +1,43 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "question": "在 MLOps 模型治理中，記錄模型從資料收集、訓練到部署的完整歷程與依賴關係，被稱為什麼？",
+      "options": [
+        "模型混淆 (Model Obfuscation)",
+        "模型血統與追溯性 (Model Lineage and Traceability)",
+        "模型蒸餾 (Model Distillation)",
+        "模型量化 (Model Quantization)"
+      ],
+      "answerIndex": 1,
+      "explanation": "模型血統 (Model Lineage) 確保了機器學習模型的透明度與可稽核性，能追溯模型所使用的資料集版本、程式碼及超參數等。"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "question": "歐盟人工智慧法案 (EU AI Act) 將 AI 系統主要依據下列哪一項進行風險分級與合規要求？",
+      "options": [
+        "模型的參數數量大小",
+        "模型所消耗的運算資源 (GPU/TPU)",
+        "應用場景與潛在危害程度",
+        "模型的商業授權模式 (開源或閉源)"
+      ],
+      "answerIndex": 2,
+      "explanation": "EU AI Act 採用基於風險的方法 (Risk-based approach)，根據 AI 系統應用的領域與潛在危害程度，將其分為不可接受風險、高風險、有限風險與最低風險。"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "question": "為了確保模型上線後不會因資料分佈改變而導致預測能力下降，MLOps 治理團隊應實施下列哪一項機制？",
+      "options": [
+        "持續資料與概念飄移監控 (Continuous Drift Monitoring)",
+        "永久鎖定訓練資料集不再更新",
+        "手動定期刪除舊的模型版本",
+        "限制系統僅處理完全相同的靜態輸入"
+      ],
+      "answerIndex": 0,
+      "explanation": "持續監控資料飄移 (Data Drift) 與概念飄移 (Concept Drift) 是 MLOps 模型治理中確保模型長期穩定性與合規性的核心維運機制。"
+    }
+  ]
+}
