@@ -1,0 +1,43 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "question": "在 MLOps 跨雲架構與多集群部署中，關於模型推論（Inference）架構的設計考量，下列何者最適當？",
+      "options": [
+        "為了確保一致性，所有跨雲流量必須強制繞回單一雲端的中央主集群處理",
+        "採用 Global Traffic Manager (GTM) 或 DNS 路由結合邊緣多集群部署，將請求導向地理位置最近的推論節點以降低延遲",
+        "多雲架構下不需要考慮資料隱私與法規遵循（如 GDPR），應集中儲存所有推論日誌",
+        "為了節省成本，模型權重檔案僅需存放在單一雲端的 Object Storage，不需進行跨雲快取"
+      ],
+      "answerIndex": 1,
+      "explanation": "在跨雲與多集群架構中，為了實現低延遲與高可用性，通常會結合 GTM/DNS 路由與邊緣部署，將使用者的請求就近導向最近的推論節點，同時需考量資料在地化與跨雲快取策略。"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "question": "在進行多雲 MLOps 的 CI/CD 模型部署與同步時，下列哪一項工具組合最常用於實現宣告式（Declarative）的多集群 GitOps 管理？",
+      "options": [
+        "Jenkins 搭配傳統 Shell Script 逐一 SSH 登入各個雲端 VM 執行部署",
+        "Argo CD 或 Flux 搭配 Kubernetes 多集群控制平面（如 Karmada 或 Cluster API）",
+        "手動登入各家雲端供應商的 Web Console 進行圖形化介面點選部署",
+        "僅依賴 Docker Hub 的 Webhook 自動觸發，不需任何叢集管理工具"
+      ],
+      "answerIndex": 1,
+      "explanation": "現代 MLOps 多集群部署普遍採用 GitOps 理念，結合 Argo CD/Flux 與 Kubernetes 多集群管理工具（如 Karmada）來實現自動化、一致且可追溯的宣告式部署。"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "question": "當企業面臨多雲 MLOps 的監控與可觀測性（Observability）挑戰時，針對模型飄移（Data/Concept Drift）與系統效能的追蹤，最佳實踐為何？",
+      "options": [
+        "各個雲端獨立收集數據，且不需標準化格式，由人工定期比對報表",
+        "僅監控 Kubernetes 節點的 CPU 與記憶體使用率，模型內部的輸出分佈不需監控",
+        "建立統一的遙測與監控管道（如 Prometheus 聯邦集群或 OpenTelemetry），集中收集跨雲推論指標與資料特徵分佈",
+        "停用所有的日誌收集以減少網路頻寬消耗與儲存成本"
+      ],
+      "answerIndex": 2,
+      "explanation": "多雲架構下，為了有效掌握模型表現與系統健康度，必須建立統一的監控管道與標準化指標（如 Prometheus/OpenTelemetry），集中追蹤模型飄移與系統效能，才能即時做出反應。"
+    }
+  ]
+}

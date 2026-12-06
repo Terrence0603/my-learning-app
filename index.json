@@ -1293,6 +1293,12 @@
           "title": "Day 215: MLOps 模型治理與合規性實戰",
           "generated": true,
           "path": "content/vibecoding-masterclass/day-215"
+        },
+        {
+          "day": 216,
+          "title": "Day 216: MLOps 跨雲架構與多集群部署實戰",
+          "generated": true,
+          "path": "content/vibecoding-masterclass/day-216"
         }
       ]
     }
