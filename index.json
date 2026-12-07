@@ -1299,6 +1299,12 @@
           "title": "Day 216: MLOps 跨雲架構與多集群部署實戰",
           "generated": true,
           "path": "content/vibecoding-masterclass/day-216"
+        },
+        {
+          "day": 217,
+          "title": "Day 217: MLOps 生成式 AI 與 LLMOps 企業級落地實戰",
+          "generated": true,
+          "path": "content/vibecoding-masterclass/day-217"
         }
       ]
     }

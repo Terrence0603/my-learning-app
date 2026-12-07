@@ -1,0 +1,43 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "question": "在企業級的 LLMOps 架構中，關於提示詞工程（Prompt Engineering）與版本控制的描述，下列何者正確？",
+      "options": [
+        "提示詞只是文字，不需要納入 CI/CD 流程進行版本控管",
+        "為了確保生成結果的一致性與可追溯性，提示詞必須像程式碼一樣進行嚴格的版本控制",
+        "提示詞的版本只需要記錄在開發者的筆記本中即可",
+        "修改提示詞不會影響大語言模型的輸出表現，因此不需要進行自動化測試"
+      ],
+      "answerIndex": 1,
+      "explanation": "在 MLOps 與 LLMOps 實踐中，提示詞（Prompt）扮演著類似程式碼的角色，直接影響 LLM 的輸出結果。因此，必須將提示詞納入版本控制與 CI/CD 流程中，以便進行追蹤、比較與自動化測試。"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "question": "關於企業導入生成式 AI 時常面臨的「幻覺（Hallucination）」問題，下列哪一項技術最常用於在企業內部知識庫中進行接地（Grounding）以減少幻覺？",
+      "options": [
+        "微調（Fine-tuning）",
+        "檢索增強生成（RAG, Retrieval-Augmented Generation）",
+        "增加模型的參數規模",
+        "提高模型的 Temperature 參數"
+      ],
+      "answerIndex": 1,
+      "explanation": "RAG（檢索增強生成）透過在生成回答前先從企業內部知識庫檢索相關事實資料，並將其作為上下文提供給 LLM，能有效將模型的回答接地（Grounding），大幅降低幻覺並確保資訊的準確性。"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "question": "在 LLMOps 的維運監控階段，評估大語言模型輸出品質時，下列哪一項指標通常用來自動化評估生成內容與參考答案的語意相似度或檢測模型是否偏離主題？",
+      "options": [
+        "CPU 使用率",
+        "網路封包流量",
+        "LLM-as-a-Judge（以大模型作為裁判）評估機制",
+        "磁碟讀寫速度 (IOPS)"
+      ],
+      "answerIndex": 2,
+      "explanation": "在 LLMOps 中，傳統的系統效能指標（如 CPU、流量）無法反映 AI 產出的品質。因此，業界廣泛採用 LLM-as-a-Judge（使用高階模型如 GPT-4 來評估其他模型輸出的相關性、忠實度等）來進行自動化的品質監控。"
+    }
+  ]
+}
