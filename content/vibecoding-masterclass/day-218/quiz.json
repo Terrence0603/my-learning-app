@@ -1,0 +1,29 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "question": "在進行 MLOps 邊緣運算與模型部署時，下列哪一項技術主要用於將神經網路的浮點數權重轉換為低精度整數，以大幅減少模型大小與記憶體佔用？",
+      "options": ["知識蒸餾 (Knowledge Distillation)", "模型量化 (Model Quantization)", "網路剪枝 (Network Pruning)", "模型架構搜尋 (NAS)"],
+      "answerIndex": 1,
+      "explanation": "模型量化 (Quantization) 是將模型
+權重從高精度（如 FP32）轉換為低精度（如 INT8）的技術，能有效降低模型大小並加速邊緣裝置上的推理速度。"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "question": "針對資源受限的邊緣裝置，下列哪一個框架或工具常被用作模型跨平台推理的最佳化引擎？",
+      "options": ["TensorFlow Extended (TFX)", "ONNX Runtime / TensorRT", "Apache Spark", "Kubeflow Pipelines"],
+      "answerIndex": 1,
+      "explanation": "ONNX Runtime 與 NVIDIA TensorRT 是專為高效能推理設計的引擎，能夠針對不同的硬體後端進行圖形優化與加速，非常適合邊緣運算部署。"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "question": "在 MLOps 邊緣端部署的架構中，為什麼「模型監控與回饋機制」特別具有挑戰性？",
+      "options": ["因為邊緣裝置通常具備無限的運算資源", "因為邊緣裝置大多處於離線或間歇性連線狀態，且資料隱私與頻寬受限", "因為雲端伺服器完全無法接收邊緣端的任何資料", "因為邊緣模型不需要進行任何版本控制"],
+      "answerIndex": 1,
+      "explanation": "邊緣裝置經常面臨網路連線不穩定（離線）、頻寬有限以及嚴格的資料隱私考量，這使得即時監控、日誌收集與模型回饋變得相對複雜且具挑戰性。"
+    }
+  ]
+}

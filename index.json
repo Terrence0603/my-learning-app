@@ -1305,6 +1305,12 @@
           "title": "Day 217: MLOps 生成式 AI 與 LLMOps 企業級落地實戰",
           "generated": true,
           "path": "content/vibecoding-masterclass/day-217"
+        },
+        {
+          "day": 218,
+          "title": "Day 218: MLOps 邊緣運算與輕\n量化模型部署實戰",
+          "generated": true,
+          "path": "content/vibecoding-masterclass/day-218"
         }
       ]
     }
