@@ -1317,6 +1317,12 @@
           "title": "Day 219: MLOps 自動化管線與 CI/CD 企業級落地實戰",
           "generated": true,
           "path": "content/vibecoding-masterclass/day-219"
+        },
+        {
+          "day": 220,
+          "title": "Day 220: MLOps 智慧監控與自動化維运维 (AIOps) 企業級實戰",
+          "generated": true,
+          "path": "content/vibecoding-masterclass/day-220"
         }
       ]
     }
