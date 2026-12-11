@@ -1323,6 +1323,12 @@
           "title": "Day 220: MLOps 智慧監控與自動化維运维 (AIOps) 企業級實戰",
           "generated": true,
           "path": "content/vibecoding-masterclass/day-220"
+        },
+        {
+          "day": 221,
+          "title": "Day 221: MLOps 系統自我修復與智慧化容災演練實戰",
+          "generated": true,
+          "path": "content/vibecoding-masterclass/day-221"
         }
       ]
     }

@@ -1,0 +1,44 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "question": "在 MLOps 系統的自我修復架構中，哪一項通常是用來即時偵測模型預測漂移（Prediction Drift）或資料漂移（Data Drift）的核心組件？",
+      "options": [
+        "CI/CD 部署流水線",
+        "自動化監控與告警系統",
+        "版本控制儲存庫",
+        "負載均衡器"
+      ],
+      "answerIndex": 1,
+      "explanation": "自動化監控與告警系統能夠持續追蹤模型的生產環境表現，並在偵測到資料或預測漂移超過閾值時觸發後續的自我修復流程。"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "question": "當智慧化容災演練（Chaos Engineering for MLOps）觸發模型服務故障注入時，最主要的目的是什麼？",
+      "options": [
+        "永久刪除損壞的模型權重",
+        "增加系統的運算成本",
+        "驗證系統自動容錯切換與降級機制的有效性",
+        "降低資料收集的頻率"
+      ],
+      "answerIndex": 2,
+      "explanation": "智慧化容災演練透過主動注入故障，目的在於驗證 MLOps 系統是否能在真實災難發生時，自動執行容錯切換（Failover）或服務降級（Graceful Degradation），確保高可用性。"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "question": "在執行自動化模型回滾（Rollback）機制時，系統通常依賴以下哪一項來快速恢復至上一個穩定版本？",
+      "options": [
+        "重新標註所有歷史訓練資料",
+        "手動重新撰寫推論程式碼",
+        "模型版本控制與容器化映像檔倉庫",
+        "增加硬體 GPU 記憶體容量"
+      ],
+      "answerIndex": 2,
+      "explanation": "完善的模型版本控制（如 MLflow Registry）搭配容器化映像檔倉庫（如 Docker Registry），能
+讓系統在偵測到新模型異常時，快速且自動地切換並部署前一個穩定的版本。"
+    }
+  ]
+}
