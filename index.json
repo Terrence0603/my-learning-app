@@ -1329,6 +1329,12 @@
           "title": "Day 221: MLOps 系統自我修復與智慧化容災演練實戰",
           "generated": true,
           "path": "content/vibecoding-masterclass/day-221"
+        },
+        {
+          "day": 222,
+          "title": "Day 222: MLOps 跨雲端多叢集協同調度與全球化落地實戰",
+          "generated": true,
+          "path": "content/vibecoding-masterclass/day-222"
         }
       ]
     }

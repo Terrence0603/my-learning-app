@@ -1,0 +1,28 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "question": "在 MLOps 跨雲端多叢集架構中，主要利用哪一項 Kubernetes開源專案來實現跨區域的統一工作負載調度與流量分發？",
+      "options": ["Kubeflow", "Karmada", "Prometheus", "MLflow"],
+      "answerIndex": 1,
+      "explanation": "Karmada (Kubernetes Resource Management Automation and Distributed Application) 是一個基於 Kubernetes 的開源多叢集管理系統，專為集中式管理多雲與多叢集環境的工作負載而設計。"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "question": "為了讓全球化落地的 AI 模型推論服務能達到最低延遲，通常會結合哪種雲端服務來進行全球流量調度與就近路由？",
+      "options": ["Cloud CDN / Anycast DNS", "Relational Database Service", "Network File System", "Batch Processing Engine"],
+      "answerIndex": 0,
+      "explanation": "透過全球負載平衡器（如 Cloud CDN 或 Anycast DNS），系統可以將使用者的請求引導至地理位置最近的推論叢集，有效降低網路延遲。"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "question": "在跨雲端 MLOps 的全球化部署中，關於模型版本控制與權重檔案（Artifacts）的分发，最佳實踐通常為何？",
+      "options": ["每次推論時從單一中央伺服器即時下載", "使用分散式物件儲存進行多區域同步與快取", "將模型權重直接打包在 Docker 映像檔中並上傳至公開 registry", "僅在單一雲端區域儲存，不允許其他區域存取"],
+      "answerIndex": 1,
+      "explanation": "為了避免跨國網路傳輸延遲與頻寬成本，最佳實踐是採用分散式物件儲存（或多區域同步快取機制），讓各地叢集能就近讀取模型權重檔案。"
+    }
+  ]
+}
