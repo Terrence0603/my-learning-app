@@ -1335,6 +1335,12 @@
           "title": "Day 222: MLOps 跨雲端多叢集協同調度與全球化落地實戰",
           "generated": true,
           "path": "content/vibecoding-masterclass/day-222"
+        },
+        {
+          "day": 223,
+          "title": "Day 223: MLOps 零信任資安防護與企業級合規治理實戰",
+          "generated": true,
+          "path": "content/vibecoding-masterclass/day-223"
         }
       ]
     }
