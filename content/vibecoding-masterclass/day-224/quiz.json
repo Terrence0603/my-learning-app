@@ -1,0 +1,29 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "question": "在 MLOps 企業級 AI 倫理與可解釋性稽核中，哪一項工具最常被用來計算全域（Global）與區域（Local）的特徵歸因（Feature Attribution），以滿足模型透明度要求？",
+      "options": ["TensorBoard", "SHAP (SHapley Additive exPlanations)", "Docker", "Kubeflow"],
+      "answerIndex": 1,
+      "explanation": "SHAP 基於博弈論的 Shapley 值，能量化每個特徵對模型預測的貢獻度，是目前企業界在 XAI 可解釋性稽核中最常使用的核心工具之一。"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "question": "企業在進行自動化決策系統（如信用評分模型）的公平性稽核時，若發現不同族群間的「預測結果陽性率」存在顯著差異，這通常違反了哪一種公平性指標？",
+      "id_alt": "q2",
+      "options": ["Demographic Parity (統計平權)", "Equalized Odds (均等機率)", "Error Rate Balance (錯誤率平衡)", "Individual Fairness (個體公平)"],
+      "answerIndex": 0,
+      "explanation": "Demographic Parity（統計平權或人口統計學均等）要求模型對不同保護群組（如性別、種族）給出正面預測結果的機率必須大致相同。"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "question": "在企業級 MLOps 的治理框架中，將 AI 倫理政策、模型偏差檢測與可解釋性報告整合至 CI/CD 管道的哪個階段進行自動化驗證最為洽當？",
+      "options": ["Model Training (模型訓練階段)", "Model Governance / CI Validation (模型驗證與合規稽核階段)", "Data Collection (資料收集階段)", "End-user Monitoring (終端用戶監控階段)"],
+      "answerIndex": 1,
+      "explanation": "為了確保模型在部署到生產環境前符合法規與企業倫理標準，必須在 Model Governance 或 CI/CD 的驗證階段自動執行偏差與可解釋性檢測。"
+    }
+  ]
+}

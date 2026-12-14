@@ -1341,6 +1341,12 @@
           "title": "Day 223: MLOps 零信任資安防護與企業級合規治理實戰",
           "generated": true,
           "path": "content/vibecoding-masterclass/day-223"
+        },
+        {
+          "day": 224,
+          "title": "Day 224: MLOps AI 倫理與可解釋性 AI (XAI) 企業級稽核實戰",
+          "generated": true,
+          "path": "content/vibecoding-masterclass/day-224"
         }
       ]
     }
