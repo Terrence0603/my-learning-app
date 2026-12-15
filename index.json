@@ -1347,6 +1347,12 @@
           "title": "Day 224: MLOps AI 倫理與可解釋性 AI (XAI) 企業級稽核實戰",
           "generated": true,
           "path": "content/vibecoding-masterclass/day-224"
+        },
+        {
+          "day": 225,
+          "title": "Day 225: MLOps 綠色運算與永續 AI 碳足跡優化企業級實戰",
+          "generated": true,
+          "path": "content/vibecoding-masterclass/day-225"
         }
       ]
     }

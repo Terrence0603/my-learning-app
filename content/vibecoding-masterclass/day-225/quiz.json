@@ -1,0 +1,29 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "question": "在 MLOps 綠色運算中，下列哪項指標最常被用來量化資料中心或 AI 訓練過程中的能源效率？",
+      "options": ["PUE (Power Usage Effectiveness)", "ROI (Return on Investment)", "CPU Utilization", "Latency"],
+      "answerIndex": 0,
+      "explanation": "PUE（電源使用效率）是評估資料中心能源效率的標準指標，數值越接近 1 代表非 IT 設備（如冷卻系統）消耗的能源越少，綠色運算中常用於計算碳足跡。"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "question": "為了降低大型語言模型（LLM）或深度學習模型在推論時的碳足跡，下列哪種模型優化技術最常被採用來減少模型大小與計算量？",
+      "options": ["Model Quantization (模型量化)", "Data Augmentation (資料增強)", "Hyperparameter Tuning (超參數調整)", "Cross-Validation (交叉驗證)"],
+      "answerIndex": 0,
+      "explanation": "模型量化（如將 FP32 轉換為 INT8 或 FP16）能顯著減少模型記憶體佔用與運算資源需求，進而降低推論時的能源消耗與碳排放。"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "question": "在企業級永續 AI 策略中，實施「碳感知調度 (Carbon-Aware Scheduling)」的核心概念是什麼？",
+      "options": ["永遠在離峰時間進行模型訓練以節省電費", "選擇碳強度（Carbon Intensity）較低的時間或地理區域來執行運算任務", "只使用太陽能發電廠的伺服器", "完全停止高碳排的深度學習訓練"],
+      "answerIndex": 1,
+      "explanation": "碳感知調度是指利用不同
+地區或不同時間點之電力網的碳強度（每度電產生的碳排放量）差異，將非即時的 AI 運算任務排程到碳排放較低的时段或地點執行。"
+    }
+  ]
+}
