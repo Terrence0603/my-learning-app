@@ -1353,6 +1353,12 @@
           "title": "Day 225: MLOps 綠色運算與永續 AI 碳足跡優化企業級實戰",
           "generated": true,
           "path": "content/vibecoding-masterclass/day-225"
+        },
+        {
+          "day": 226,
+          "title": "Day 226: MLOps 量子運算與次世代 AI 架構前瞻佈署實戰",
+          "generated": true,
+          "path": "content/vibecoding-masterclass/day-226"
         }
       ]
     }

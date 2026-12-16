@@ -1,0 +1,43 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "question": "在 MLOps 與次世代 AI 架構中，關於量子運算（Quantum Computing）與經典 AI 的結合，下列何者描述最為正確？",
+      "options": [
+        "量子運算目前已能全面取代傳統 GPU 深度學習架構",
+        "混合式量子經典演算法（Hybrid Quantum-Classical Algorithms）是現階段實現量子優勢（Quantum Advantage）與 MLOps 整合的最可行路徑",
+        "量子位元（Qubit）完全不會受到雜訊與 decoherence 的影響",
+        "量子機器學習不需要進行任何傳統的資料前處理與特徵工程"
+      ],
+      "answerIndex": 1,
+      "explanation": "在目前處於 NISQ（噪雜中型量子）時代，混合式量子經典演算法（如 VQE、QNN）結合了經典電腦的優化能力與量子電腦的平行計算優勢，是現階段 MLOps 實踐中最具實用性與前瞻性的作法。"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "question": "針對次世代 AI 架構中的「神經符號 AI（Neuro-Symbolic AI）」，其主要核心優勢為何？",
+      "options": [
+        "完全捨棄深度學習，僅依賴傳統的邏輯規則推導",
+        "大幅降低模型訓練所需的硬體運算資源至零",
+        "結合深度學習的感知能力與符號 AI 的邏輯推理與可解釋性（Explainability）",
+        "僅適用於量子電腦硬體平台，無法在傳統雲端架構運行"
+      ],
+      "answerIndex": 2,
+      "explanation": "神經符號 AI 旨在融合「聯結主義」（深度學習的模式識別與感知）與「符號主義」（邏輯推理與規則），能有效解決黑盒子模型的幻覺與缺乏可解釋性問題。"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "question": "在建構前瞻性 MLOps 管道以支援量子與次世代 AI 模型時，下列哪一項不是主要的維運（Ops）挑戰？",
+      "options": [
+        "量子硬體（QPU）的雲端存取與異質資源調度",
+        "模型版本控制需同時涵蓋傳統權重與量子電路（Quantum Circuit）藍圖",
+        "資料儲存空間的成本完全歸零且不需要進行資料治理",
+        "針對混合式架構的自動化 CI/CD 測試與效能監控"
+      ],
+      "answerIndex": 2,
+      "explanation": "資料儲存成本歸零與不需要資料治理在任何 AI 架構中都是不切實際的假設。次世代 MLOps 反而更需要嚴格的資料治理、異質硬體調度（CPU/GPU/QPU）以及複雜的版本控制。"
+    }
+  ]
+}
