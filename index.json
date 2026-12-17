@@ -1359,6 +1359,12 @@
           "title": "Day 226: MLOps 量子運算與次世代 AI 架構前瞻佈署實戰",
           "generated": true,
           "path": "content/vibecoding-masterclass/day-226"
+        },
+        {
+          "day": 227,
+          "title": "Day 227: MLOps 自治化 AI Agent 蜂群協同與超大型智慧系統終極落地實戰",
+          "generated": true,
+          "path": "content/vibecoding-masterclass/day-227"
         }
       ]
     }

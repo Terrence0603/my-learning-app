@@ -1,0 +1,28 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "question": "在 MLOps 自治化 AI Agent 蜂群協同系統中，哪一個核心組件負責跨叢集與動態資源調度，以確保超大型智慧系統的高可用性與彈性？",
+      "options": ["傳統單機 Python 排程器", "分散式 Kubernetes 結合智慧負載預測網格", "手動維運終端機腳本", "單一集中式關聯式資料庫"],
+      "answerIndex": 1,
+      "explanation": "超大型智慧系統需要處理海量資料與動態 Agent 任務，因此必須依賴分散式 Kubernetes 結合智慧負載預測網格來實現自動化、動態的資源調度與彈性擴展。"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "question": "關於 AI Agent 蜂群（Agent Swarm）在 MLOps 終極落地實戰中的協同機制，下列敘述何者正確？",
+      "options": ["所有 Agent 必須共用同一個全域變數記憶體以避免溝通延遲", "Agent 之間透過分散式訊息佇列與共識協議進行自主協作與任務分工", "Agent 蜂群不需要任何監控與迴饋機制即可永久自我修正", "人類必須手動介入每一個 Agent 的微小決策步驟"],
+      "answerIndex": 1,
+      "explanation": "AI Agent 蜂群強調自主協同，透過分散式訊息佇列（如 Kafka、RabbitMQ）與共識協議，各個專責 Agent 可以有效進行溝通、任務分工與集體決策。"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "question": "在進行 MLOps 自治化系統的持續監控與自動回溯（Auto-remediation）時，當偵測到模型出現顯著效能衰退（Model Drift），系統的最佳處置流程為何？",
+      "options": ["直接關閉整個系統等待人工重新開發", "自動觸發資料與模型管線，進行線上評估、自動重新訓練與安全驗證部署", "忽略衰退，僅記錄在日誌檔案中", "刪除所有歷史資料並重新初始化資料庫"],
+      "answerIndex": 1,
+      "explanation": "自治化 AI MLOps 系統的核心在於自動化迴圈，當偵測到模型飄移時，應自動觸發管線進行重訓與嚴格的安全驗證，實現無縫的自我修復與持續交付。"
+    }
+  ]
+}
